@@ -28,17 +28,6 @@ Project ini dikembangkan menggunakan Laravel sebagai bagian dari pembelajaran pe
 | Blade | Template Laravel |
 | Git & GitHub | Version control |
 
-## 📸 Preview Website
-
-Tambahkan screenshot halaman website DIGILIB di bagian ini.
-
-Contoh:
-- Homepage
-- Katalog Buku
-- Detail Buku
-- Login dan Register
-- Dashboard Admin
-
 ## ⚙️ Instalasi
 
 Ikuti langkah berikut untuk menjalankan project secara lokal.
